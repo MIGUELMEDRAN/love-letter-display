@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,43 +6,46 @@
 
 @layer base {
   :root {
-    --background: 15 33% 97%;
-    --foreground: 350 25% 20%;
+    --background: 0 0% 98%;
+    --foreground: 0 20% 15%;
 
-    --card: 20 40% 98%;
-    --card-foreground: 350 25% 20%;
+    --card: 0 20% 97%;
+    --card-foreground: 0 20% 15%;
 
-    --popover: 20 40% 98%;
-    --popover-foreground: 350 25% 20%;
+    --popover: 0 20% 97%;
+    --popover-foreground: 0 20% 15%;
 
-    --primary: 350 60% 55%;
+    --primary: 350 70% 40%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 30 50% 90%;
-    --secondary-foreground: 350 25% 25%;
+    --secondary: 350 30% 92%;
+    --secondary-foreground: 350 50% 25%;
 
-    --muted: 30 30% 92%;
+    --muted: 350 20% 94%;
     --muted-foreground: 350 15% 45%;
 
-    --accent: 350 45% 75%;
-    --accent-foreground: 350 30% 20%;
+    --accent: 40 60% 50%;
+    --accent-foreground: 40 80% 15%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 30 30% 85%;
-    --input: 30 30% 85%;
-    --ring: 350 60% 55%;
+    --border: 350 20% 88%;
+    --input: 350 20% 88%;
+    --ring: 350 70% 40%;
 
     --radius: 0.75rem;
 
     /* Romantic custom tokens */
-    --paper: 35 60% 96%;
-    --paper-border: 30 40% 80%;
-    --rose-glow: 350 70% 65%;
-    --warm-cream: 38 70% 94%;
-    --gold-accent: 42 80% 55%;
-    --romantic-shadow: 350 30% 30%;
+    --wine: 350 70% 30%;
+    --wine-light: 350 60% 45%;
+    --rose-soft: 350 40% 85%;
+    --rose-blush: 350 50% 90%;
+    --cream: 40 50% 96%;
+    --gold: 42 80% 55%;
+    --gold-soft: 42 60% 75%;
+    --paper: 38 60% 96%;
+    --paper-border: 35 40% 80%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -55,36 +58,44 @@
   }
 
   .dark {
-    --background: 350 20% 8%;
-    --foreground: 30 30% 92%;
+    --background: 350 25% 8%;
+    --foreground: 40 30% 92%;
 
-    --card: 350 20% 12%;
-    --card-foreground: 30 30% 92%;
+    --card: 350 25% 12%;
+    --card-foreground: 40 30% 92%;
 
-    --popover: 350 20% 12%;
-    --popover-foreground: 30 30% 92%;
+    --popover: 350 25% 12%;
+    --popover-foreground: 40 30% 92%;
 
-    --primary: 350 55% 60%;
+    --primary: 350 60% 55%;
     --primary-foreground: 350 20% 10%;
 
-    --secondary: 350 20% 18%;
-    --secondary-foreground: 30 30% 90%;
+    --secondary: 350 25% 18%;
+    --secondary-foreground: 40 30% 90%;
 
-    --muted: 350 15% 20%;
-    --muted-foreground: 30 20% 60%;
+    --muted: 350 20% 20%;
+    --muted-foreground: 40 20% 60%;
 
-    --accent: 350 40% 35%;
-    --accent-foreground: 30 30% 92%;
+    --accent: 42 50% 45%;
+    --accent-foreground: 40 30% 92%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 350 20% 20%;
-    --input: 350 20% 20%;
-    --ring: 350 55% 60%;
+    --border: 350 25% 20%;
+    --input: 350 25% 20%;
+    --ring: 350 60% 55%;
 
-    --paper: 35 20% 15%;
-    --paper-border: 30 20% 25%;
+    --wine: 350 50% 50%;
+    --wine-light: 350 45% 60%;
+    --rose-soft: 350 30% 25%;
+    --rose-blush: 350 25% 20%;
+    --cream: 40 20% 15%;
+    --gold: 42 60% 50%;
+    --gold-soft: 42 40% 35%;
+    --paper: 38 20% 15%;
+    --paper-border: 35 20% 25%;
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -103,7 +114,7 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: 'Lora', Georgia, serif;
+    font-family: 'Poppins', sans-serif;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -115,24 +126,33 @@
   .romantic-gradient {
     background: linear-gradient(
       135deg,
-      hsl(var(--warm-cream)) 0%,
-      hsl(var(--background)) 50%,
-      hsl(var(--secondary)) 100%
+      hsl(var(--cream)) 0%,
+      hsl(var(--rose-blush)) 50%,
+      hsl(var(--rose-soft)) 100%
+    );
+  }
+
+  .lock-gradient {
+    background: linear-gradient(
+      180deg,
+      hsl(var(--wine) / 0.9) 0%,
+      hsl(var(--primary) / 0.85) 50%,
+      hsl(var(--wine-light) / 0.9) 100%
     );
   }
 
   .paper-texture {
     background-color: hsl(var(--paper));
     background-image: 
-      radial-gradient(ellipse at 20% 30%, hsl(var(--warm-cream) / 0.4) 0%, transparent 50%),
-      radial-gradient(ellipse at 80% 70%, hsl(var(--accent) / 0.1) 0%, transparent 50%);
+      radial-gradient(ellipse at 20% 30%, hsl(var(--cream) / 0.6) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 70%, hsl(var(--rose-soft) / 0.3) 0%, transparent 50%);
   }
 
   .letter-shadow {
     box-shadow: 
-      0 4px 6px -1px hsl(var(--romantic-shadow) / 0.1),
-      0 10px 30px -5px hsl(var(--romantic-shadow) / 0.15),
-      0 20px 50px -10px hsl(var(--romantic-shadow) / 0.1);
+      0 4px 6px -1px hsl(var(--wine) / 0.1),
+      0 10px 30px -5px hsl(var(--wine) / 0.15),
+      0 20px 50px -10px hsl(var(--wine) / 0.1);
   }
 
   .floating-button {
@@ -149,13 +169,23 @@
     transform: translateY(-2px);
   }
 
-  .heart-float {
-    animation: heartFloat 6s ease-in-out infinite;
+  .card-romantic {
+    @apply bg-card rounded-xl border border-border;
+    box-shadow: 
+      0 4px 20px -5px hsl(var(--wine) / 0.1),
+      0 2px 8px -3px hsl(var(--wine) / 0.08);
   }
 
-  .heart-float-delayed {
-    animation: heartFloat 6s ease-in-out infinite;
-    animation-delay: -3s;
+  .video-card {
+    @apply relative overflow-hidden rounded-xl;
+    background: linear-gradient(to bottom, hsl(var(--cream)), hsl(var(--card)));
+    box-shadow: 
+      0 8px 30px -8px hsl(var(--wine) / 0.15),
+      0 4px 12px -4px hsl(var(--wine) / 0.1);
+  }
+
+  .gold-border {
+    border: 1px solid hsl(var(--gold-soft));
   }
 }
 
@@ -167,29 +197,68 @@
   }
 
   .text-letter-body {
-    font-family: 'Lora', Georgia, serif;
+    font-family: 'Poppins', sans-serif;
     line-height: 1.7;
     letter-spacing: 0.01em;
   }
+
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .bg-wine {
+    background-color: hsl(var(--wine));
+  }
+
+  .bg-wine-light {
+    background-color: hsl(var(--wine-light));
+  }
 }
 
-@keyframes heartFloat {
+/* Animations */
+@keyframes float {
   0%, 100% {
     transform: translateY(0) rotate(0deg);
-    opacity: 0.6;
-  }
-  25% {
-    transform: translateY(-20px) rotate(5deg);
-    opacity: 0.8;
-  }
-  50% {
-    transform: translateY(-10px) rotate(-3deg);
     opacity: 0.7;
   }
-  75% {
-    transform: translateY(-25px) rotate(3deg);
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+    opacity: 1;
+  }
+}
+
+@keyframes floatPetal {
+  0% {
+    transform: translateY(-10vh) rotate(0deg) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg) translateX(50px);
+    opacity: 0;
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
     opacity: 0.9;
   }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
 }
 
 @keyframes paperUnfold {
@@ -207,21 +276,46 @@
   }
 }
 
-@keyframes fadeInBackdrop {
-  from {
-    opacity: 0;
-    backdrop-filter: blur(0px);
-  }
-  to {
-    opacity: 1;
-    backdrop-filter: blur(8px);
-  }
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: -3s;
+}
+
+.animate-petal {
+  animation: floatPetal 15s linear infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
 }
 
 .animate-paper-unfold {
   animation: paperUnfold 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
 }
 
-.animate-backdrop {
-  animation: fadeInBackdrop 0.3s ease-out forwards;
+/* Scrollbar styling */
+.romantic-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.romantic-scroll::-webkit-scrollbar-track {
+  background: hsl(var(--rose-soft) / 0.3);
+  border-radius: 4px;
+}
+
+.romantic-scroll::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.5);
+  border-radius: 4px;
+}
+
+.romantic-scroll::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.7);
 }
